@@ -1,0 +1,54 @@
+{
+  "wards": [
+    {
+      "name": "心内科ICU",
+      "code": "CCU",
+      "priority": 1,
+      "color": "RED",
+      "description": "心脏内科重症监护室",
+      "floor": 3,
+      "deviceCount": 3
+    },
+    {
+      "name": "神经内科ICU",
+      "code": "NICU",
+      "priority": 1,
+      "color": "RED",
+      "description": "神经内科重症监护室",
+      "floor": 5,
+      "deviceCount": 3
+    },
+    {
+      "name": "普外科",
+      "code": "GENSUR",
+      "priority": 2,
+      "color": "YELLOW",
+      "description": "普通外科病房",
+      "floor": 7,
+      "deviceCount": 2
+    },
+    {
+      "name": "急诊",
+      "code": "ER",
+      "priority": 1,
+      "color": "RED",
+      "description": "急诊抢救区",
+      "floor": 1,
+      "deviceCount": 2
+    },
+    {
+      "name": "儿科",
+      "code": "PED",
+      "priority": 3,
+      "color": "GREEN",
+      "description": "儿科病房",
+      "floor": 8,
+      "deviceCount": 1
+    }
+  ],
+  "meta": {
+    "hospital": "某三甲医院",
+    "department": "护理部",
+    "lastUpdated": "2026-04-19"
+  }
+}

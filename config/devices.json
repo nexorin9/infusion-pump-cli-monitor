@@ -1,0 +1,130 @@
+{
+  "devices": [
+    {
+      "id": "PUMP-001",
+      "name": "1号床输液泵",
+      "type": "INFUSION_PUMP",
+      "ward": "心内科ICU",
+      "location": "3楼心内科ICU-1床",
+      "installDate": "2023-06-15",
+      "manufacturer": "Baxter",
+      "model": "Baxter Colleague 3",
+      "serialNumber": "BC3-2023-001"
+    },
+    {
+      "id": "PUMP-002",
+      "name": "2号床输液泵",
+      "type": "INFUSION_PUMP",
+      "ward": "心内科ICU",
+      "location": "3楼心内科ICU-2床",
+      "installDate": "2023-06-15",
+      "manufacturer": "Baxter",
+      "model": "Baxter Colleague 3",
+      "serialNumber": "BC3-2023-002"
+    },
+    {
+      "id": "PUMP-003",
+      "name": "3号床输液泵",
+      "type": "INFUSION_PUMP",
+      "ward": "心内科ICU",
+      "location": "3楼心内科ICU-3床",
+      "installDate": "2023-08-20",
+      "manufacturer": "Fresenius",
+      "model": "Fresenius Kabi Volumat",
+      "serialNumber": "FKV-2023-003"
+    },
+    {
+      "id": "PUMP-004",
+      "name": "1号床输液泵",
+      "type": "INFUSION_PUMP",
+      "ward": "神经内科ICU",
+      "location": "5楼神经内科ICU-1床",
+      "installDate": "2023-05-10",
+      "manufacturer": "Baxter",
+      "model": "Baxter Colleague 3",
+      "serialNumber": "BC3-2023-004"
+    },
+    {
+      "id": "PUMP-005",
+      "name": "2号床输液泵",
+      "type": "INFUSION_PUMP",
+      "ward": "神经内科ICU",
+      "location": "5楼神经内科ICU-2床",
+      "installDate": "2023-05-10",
+      "manufacturer": "Braun",
+      "model": "Braun Infusomat",
+      "serialNumber": "BI-2023-005"
+    },
+    {
+      "id": "MON-001",
+      "name": "1号床监护仪",
+      "type": "CARDIAC_MONITOR",
+      "ward": "神经内科ICU",
+      "location": "5楼神经内科ICU-1床",
+      "installDate": "2023-04-15",
+      "manufacturer": "Siemens",
+      "model": "Siemens SC7000",
+      "serialNumber": "SC7K-2023-001"
+    },
+    {
+      "id": "PUMP-006",
+      "name": "1号床输液泵",
+      "type": "INFUSION_PUMP",
+      "ward": "普外科",
+      "location": "7楼普外科-1床",
+      "installDate": "2023-07-25",
+      "manufacturer": "Baxter",
+      "model": "Baxter Colleague 3",
+      "serialNumber": "BC3-2023-006"
+    },
+    {
+      "id": "PUMP-007",
+      "name": "2号床输液泵",
+      "type": "INFUSION_PUMP",
+      "ward": "普外科",
+      "location": "7楼普外科-2床",
+      "installDate": "2023-07-25",
+      "manufacturer": "Braun",
+      "model": "Braun Infusomat",
+      "serialNumber": "BI-2023-007"
+    },
+    {
+      "id": "PUMP-008",
+      "name": "1号床输液泵",
+      "type": "INFUSION_PUMP",
+      "ward": "急诊",
+      "location": "1楼急诊抢救区-1床",
+      "installDate": "2023-03-01",
+      "manufacturer": "Baxter",
+      "model": "Baxter Colleague 3",
+      "serialNumber": "BC3-2023-008"
+    },
+    {
+      "id": "MON-002",
+      "name": "1号床监护仪",
+      "type": "CARDIAC_MONITOR",
+      "ward": "急诊",
+      "location": "1楼急诊抢救区-1床",
+      "installDate": "2023-03-01",
+      "manufacturer": "Siemens",
+      "model": "Siemens SC7000",
+      "serialNumber": "SC7K-2023-002"
+    },
+    {
+      "id": "PUMP-009",
+      "name": "1号床输液泵",
+      "type": "INFUSION_PUMP",
+      "ward": "儿科",
+      "location": "8楼儿科-1床",
+      "installDate": "2023-09-10",
+      "manufacturer": "Fresenius",
+      "model": "Fresenius Kabi Volumat",
+      "serialNumber": "FKV-2023-009"
+    }
+  ],
+  "meta": {
+    "hospital": "某三甲医院",
+    "department": "医学工程科",
+    "lastUpdated": "2026-04-19"
+  }
+}

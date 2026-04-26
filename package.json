@@ -1,0 +1,36 @@
+{
+  "name": "infusion-pump-cli-monitor",
+  "version": "1.0.0",
+  "description": "轻量边缘CLI程序监控全院输液泵/监护仪设备状态日志，在终端实时显示彩色告警面板",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "infusion-monitor": "./bin/infusion-monitor"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest",
+    "generate-data": "tsx scripts/generate-sample-data.ts"
+  },
+  "keywords": [
+    "infusion-pump",
+    "monitor",
+    "cli",
+    "hospital",
+    "medical-device"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

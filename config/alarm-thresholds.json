@@ -1,0 +1,66 @@
+{
+  "defaultThreshold": {
+    "maxAlarmCount": 10,
+    "escalationThreshold": 5,
+    "escalationLevel": "CRITICAL"
+  },
+  "deviceOverrides": [
+    {
+      "deviceType": "INFUSION_PUMP",
+      "maxAlarmCount": 15,
+      "escalationThreshold": 7,
+      "escalationLevel": "CRITICAL"
+    },
+    {
+      "deviceType": "CARDIAC_MONITOR",
+      "maxAlarmCount": 8,
+      "escalationThreshold": 4,
+      "escalationLevel": "EMERGENCY"
+    },
+    {
+      "deviceType": "VENTILATOR",
+      "maxAlarmCount": 5,
+      "escalationThreshold": 3,
+      "escalationLevel": "EMERGENCY"
+    },
+    {
+      "deviceType": "SYRINGE_PUMP",
+      "maxAlarmCount": 12,
+      "escalationThreshold": 6,
+      "escalationLevel": "CRITICAL"
+    },
+    {
+      "deviceType": "IPC_PUMP",
+      "maxAlarmCount": 12,
+      "escalationThreshold": 6,
+      "escalationLevel": "CRITICAL"
+    }
+  ],
+  "wardOverrides": [
+    {
+      "ward": "心内科ICU",
+      "maxAlarmCount": 8,
+      "escalationThreshold": 4,
+      "escalationLevel": "EMERGENCY"
+    },
+    {
+      "ward": "神经内科ICU",
+      "maxAlarmCount": 8,
+      "escalationThreshold": 4,
+      "escalationLevel": "EMERGENCY"
+    }
+  ],
+  "alarmCodeSeverity": {
+    "OCCL": "WARNING",
+    "DOOR": "WARNING",
+    "AIR": "WARNING",
+    "EMPTY": "WARNING",
+    "LOWBAT": "WARNING",
+    "E001": "CRITICAL",
+    "E002": "CRITICAL",
+    "E003": "EMERGENCY",
+    "E004": "EMERGENCY",
+    "COMM": "WARNING",
+    "CAL": "INFO"
+  }
+}
